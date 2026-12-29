@@ -77,7 +77,7 @@
         <div class="next-title">What happens next</div>
         <ol>
           <li>Watch your email for your registration confirmation and payment receipt.</li>
-          <li>Camp time and location are coming soon. We'll share them with registered families before camp.</li>
+          <li>Camp runs <strong>4–7 PM both days at Fresno Pacific University</strong> in Fresno, CA.</li>
           <li>Questions? Call or text <a href="tel:5597976168" style="white-space:nowrap">559-797-6168</a> or message us on <a href="https://instagram.com/Calebfosterr1" target="_blank" rel="noopener noreferrer">Instagram</a>.</li>
         </ol>
       </div>
@@ -101,7 +101,7 @@
       var athletes = firstNumber(q.get('athletes')) || 1;
       var total = firstNumber(q.get('total'));
       var sid = q.get('sid') || '';
-      var price = days === 2 ? 120 : days === 1 ? 85 : null;
+      var price = days === 2 ? 130 : days === 1 ? 85 : null;
       var value = total || (price ? price * athletes : null);
 
       // Don't count the same registration twice if the page is refreshed
