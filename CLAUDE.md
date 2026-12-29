@@ -16,13 +16,12 @@ The marketing plan lives in a private Claude doc, not in this repository: https:
 Pick up here in a new session. Remove items as they're finished.
 
 - **Prizes section (drafted, not live):** an Apple-style sideways-scrolling row of 5 prize cards (Gift Card, Camp Beanie, Hoodie, Backpack, Gift Card), saved in `drafts/prizes-section.html`. It goes in `index.html` directly before the "Your Host" section. The prizes are now known (see "What You Get" in Business facts), so the draft's gift card cards should name the $25–$80 gift cards to Chick-fil-A, Starbucks or VS Athletics. Before publishing, the owner still needs to give: how athletes win the prizes (the "daily games" line is a guess), and optionally real photos to replace the gold icons. The `drafts/` folder is excluded from the website in `_config.yml`.
-- **Camp times and location:** not set yet; the Time and Location cards on `index.html` say TBA.
 - **Jotform:** consider adding the dates to the "How many days" question (Day 1: Fri Jan 8, Day 2: Sat Jan 9).
 - **Completed-registration tracking:** `thank-you.html` is built. After it's live, point the Jotform's after-submit redirect to `https://theathletecoaches.com/thank-you.html` with `days`, `athletes`, `total` and `sid` (submission ID) in the link, then test one registration. Don't also set up the Zapier zap, or registrations are counted twice.
 - **Privacy notice:** suggested a short footer note that the site uses Google Analytics.
 - **Marketing:** dates are set, so the next steps are the dates announcement, early access for past families, and Instagram posts (see the marketing plan).
 - **Search setup the owner must do:** verify the site in Google Search Console (add their verification meta tag to both pages' `<head>`, then submit `sitemap.xml`), and create a Google Business Profile.
-- **Service area:** the site says "Fresno, CA" (titles, descriptions, Location card note, structured data). This was assumed; confirm with the owner.
+- **Service area:** Fresno, CA is confirmed (the camp is at Fresno Pacific University).
 
 ## Search (SEO) setup
 
@@ -41,7 +40,7 @@ Anything pushed to `main` goes live on the public site, so:
 ## Business facts to keep consistent
 
 - The only contact email is `elitepc.coaching@gmail.com`. Don't add any other address.
-- The first camp was 3 days. The upcoming camp is 2 days, Friday and Saturday, January 8–9, 2027, for ages 12–17. Camp times and location are not set yet (the Time and Location cards say TBA).
+- The first camp was 3 days. The upcoming camp is 2 days, Friday and Saturday, January 8–9, 2027, for ages 12–17. Camp runs 4–7 PM both days at Fresno Pacific University in Fresno, CA (shown on the Time and Location cards, in the Event JSON-LD with startDate 2027-01-08T16:00 and endDate 2027-01-09T19:00 Pacific, and on `thank-you.html`).
 - Each camp day has 4 parts, shown under "What to Expect": 1. Purpose of the Day (a Bible verse and theme, and how athletes should live it out), 2. Warmup, 3. 2 Rotating Event Stations, 4. Group Game & Day Recap. The verse card in step 1 shows Hebrews 12:1 as an example.
 - "What You Get" box on `index.html`: a free camp T-shirt for every athlete; a chance to win a pair of spikes (only with the 2-Day Bundle); and a chance to win camp prizes: $25–$80 gift cards to Chick-fil-A, Starbucks or VS Athletics, a camp hoodie, a Nike sports backpack, or a camp beanie. Who is eligible for these camp prizes (all campers or bundle buyers only) has not been confirmed.
 - Events (2 stations a day): "Day 1: Rhythm and Technique" = Long Jump and Hurdles; "Day 2: Speed and Power" = Speed & Blocks (sprints) and Shot Put.
