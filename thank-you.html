@@ -101,8 +101,8 @@
       var athletes = firstNumber(q.get('athletes')) || 1;
       var total = firstNumber(q.get('total'));
       var sid = q.get('sid') || '';
-      var price = days === 2 ? 150 : days === 1 ? 85 : null;
-      var value = total || (price ? price * athletes : null);
+      var price = days === 2 ? 155.43 : days === 1 ? 85 : null;
+      var value = total || (price ? Math.round(price * athletes * 100) / 100 : null);
 
       // Don't count the same registration twice if the page is refreshed
       var key = 'etc_registration_sent_' + (sid || 'nosid');
